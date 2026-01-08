@@ -1,0 +1,113 @@
+ body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+ .header-logo img{
+    padding: 0;
+    width: 80px;
+    margin-top: 4px;
+    max-height: 70px;
+    font-size: 0;
+    display: inline-block;
+}
+.header-logo{
+    width:50%
+}
+.header-links{
+    width:50%;
+    text-align: right;
+    margin-top: 25px;
+}
+
+header {
+    height: 70px;
+    background-color: #090b13;
+    display: flex;
+    padding: 0 36px;
+}
+.header-login{
+    text-transform: uppercase;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 8px 16px;
+    letter-spacing: 1.5px;
+    border: 1px solid #f9f9f9;
+    border-radius: 4px;
+    text-decoration: none;
+    color: #f9f9f9;
+}
+.header-login:hover {
+    background-color: #f9f9f9;
+    color: #000;
+    cursor: pointer;
+}
+main{
+    background: url(login-background.jpg);
+    height: 90%;
+    background-position: top;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    width: 100%;
+}
+.cta-logo-one{
+    margin-top: 50px;
+    margin-left: 460px;
+    justify-content: center; 
+    max-width: 600px;
+    min-height: 1px;
+    width: 100%;
+}
+button{
+    margin-left: 435px;
+    margin-top: 20px;
+    background-color: #0063e5;
+    font-weight: bold;
+    padding: 16px 0;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    width: 650px;
+    font-size: 25px; 
+}
+button:hover{
+    background-color: #0483ee;
+    cursor: pointer;
+}
+.description{
+    font-size: 11px;
+    color: #f9f9f9;
+    letter-spacing: 1.5px;
+    text-align: center;
+    margin-top: 20px;
+    width: 650px;
+    margin-left: 435px;
+    line-height: 1.5;
+}
+.cta-logo-two{
+    margin-left: 435px;
+    justify-content: center; 
+    max-width: 650px;
+    min-height: 1px;
+    width: 100%;
+}
+footer{
+    height: 150px;
+    background-color: #090b13;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+ .footer-text{
+  text-decoration: none;
+  background-color: #1f1f1f;    
+  color: #ffffff;                
+  border: 1px solid #3a3a3a;   
+  padding: 10px 20px;
+  font-size: 14px;
+  border-radius: 8px;            
+  cursor: pointer;
+  margin-left: 1385px;
+}  
+
+
